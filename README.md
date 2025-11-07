@@ -28,4 +28,4 @@ for casual riders to annual members.
 - SQL query documentation
 - Business recommendations
 
-[Link to Dashboard] | [Link to Report]
+[[Link to Dashboard](https://public.tableau.com/app/profile/radhika.b4512/viz/CyclisticBikeShareAnalysis2024/Dashboard1)] | [Link to Report]
